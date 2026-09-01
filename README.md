@@ -21,4 +21,4 @@ Ready for a perfect lawn? Reach out to us today for a free quote:
 - **WhatsApp:** [Message us on WhatsApp](https://wa.me/27814710330?text=Hi%20Aupaki%27s%2C%20I%27d%20like%20a%20free%20quote%20for%20lawn%20care.)
 
 ---
-*Visit our website: https://lordmantsotsiu.github.io/Aupaki-s-Grass-Cutting/*
+*Visit our website: https://aupaki-s-grass-cutting.vercel.app/*
